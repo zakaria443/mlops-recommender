@@ -1,0 +1,11 @@
+$folders = @(
+    "src/data", "src/features", "src/models",
+    "src/serving", "src/monitoring",
+    "data/raw", "data/processed", "data/features",
+    "models", "tests/unit", "tests/integration",
+    "notebooks", ".github/workflows"
+)
+
+foreach ($folder in $folders) {
+    New-Item -ItemType File -Path "$folder/.gitkeep" -Force
+}
